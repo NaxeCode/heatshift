@@ -6,7 +6,7 @@
 
 ## What is established by the project
 
-HeatShift is planned for one Miami landscaping crew, one location, one day, a paid shift, and up to four tasks. A supervisor enters a text work order, reviews AI-extracted task cards, and makes the final schedule decision. The proposed comparison must preserve durations, breaks, appointments, dependencies, and shift boundaries. Planned task fields distinguish indoor from outdoor work but do not yet record physical effort. Forecast exposure is a comparison measure, not a determination that work is safe. The application and its live integrations were still planned when this first pass was written. See [README.md](../../README.md), [docs/BUILD_PLAN.md](../BUILD_PLAN.md), [AGENTS.md](../../AGENTS.md), and [issue #3](https://github.com/NaxeCode/heatshift/issues/3).
+HeatShift is planned for one Miami landscaping crew, one location, one day, a paid shift, and up to four tasks. A supervisor enters a text work order, reviews AI-extracted task cards, and makes the final schedule decision. The proposed comparison must preserve durations, breaks, appointments, dependencies, and shift boundaries. Planned task fields distinguish indoor from outdoor work but do not yet record physical effort. Forecast exposure is a comparison measure, not a determination that work is safe. The application and its live integrations were still planned when this first pass was written. See [README.md](../../README.md), [docs/BUILD_PLAN.md](../BUILD_PLAN.md), and [issue #3](https://github.com/NaxeCode/heatshift/issues/3).
 
 ## A fictional Miami workday
 
